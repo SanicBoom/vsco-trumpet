@@ -144,5 +144,649 @@
     "susvib_sum_shtrumpet_susvib_f4_v2_rr1": "susvib/Sum_SHTrumpet_susvib_F4_v2_rr1.wav",
     "susvib_sum_shtrumpet_susvib_g3_v1_rr1": "susvib/Sum_SHTrumpet_susvib_G3_v1_rr1.wav",
     "susvib_sum_shtrumpet_susvib_g3_v2_rr1": "susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "F2",
+      "sample": "stac_sum_shtrumpet_stac_f2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F2",
+      "sample": "sus_sum_shtrumpet_sus_f2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F2",
+      "sample": "susvib_sum_shtrumpet_susvib_f2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F2",
+      "sample": "stac_sum_shtrumpet_stac_f2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F2",
+      "sample": "susvib_sum_shtrumpet_susvib_f2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F2",
+      "sample": "stac_sum_shtrumpet_stac_f2_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F2",
+      "sample": "sus_sum_shtrumpet_sus_f2_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "stac_sum_shtrumpet_stac_a2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A2",
+      "sample": "sus_sum_shtrumpet_sus_a2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A2",
+      "sample": "susvib_sum_shtrumpet_susvib_a2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A2",
+      "sample": "stac_sum_shtrumpet_stac_a2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A2",
+      "sample": "susvib_sum_shtrumpet_susvib_a2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A2",
+      "sample": "stac_sum_shtrumpet_stac_a2_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "sus_sum_shtrumpet_sus_a2_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A#2",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_as2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A#2",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_as2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "A#2",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_as2_v3_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A#2",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_as2_v3_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_c3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C3",
+      "sample": "stac_sum_shtrumpet_stac_c3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_c3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C3",
+      "sample": "sus_sum_shtrumpet_sus_c3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C3",
+      "sample": "susvib_sum_shtrumpet_susvib_c3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C3",
+      "sample": "stac_sum_shtrumpet_stac_c3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C3",
+      "sample": "susvib_sum_shtrumpet_susvib_c3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_c3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "stac_sum_shtrumpet_stac_c3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_c3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "sus_sum_shtrumpet_sus_c3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_d3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "D3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_d3_v3_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_ds3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#3",
+      "sample": "stac_sum_shtrumpet_stac_ds3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#3",
+      "sample": "sus_sum_shtrumpet_sus_ds3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#3",
+      "sample": "susvib_sum_shtrumpet_susvib_ds3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#3",
+      "sample": "stac_sum_shtrumpet_stac_ds3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D#3",
+      "sample": "susvib_sum_shtrumpet_susvib_ds3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D#3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_ds3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "stac_sum_shtrumpet_stac_ds3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "sus_sum_shtrumpet_sus_ds3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F3",
+      "sample": "stac_sum_shtrumpet_stac_f3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F3",
+      "sample": "susvib_sum_shtrumpet_susvib_f3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F3",
+      "sample": "stac_sum_shtrumpet_stac_f3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F3",
+      "sample": "susvib_sum_shtrumpet_susvib_f3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F3",
+      "sample": "stac_sum_shtrumpet_stac_f3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "stac_sum_shtrumpet_stac_g3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "G3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_g3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "G3",
+      "sample": "sus_sum_shtrumpet_sus_g3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "G3",
+      "sample": "susvib_sum_shtrumpet_susvib_g3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "G3",
+      "sample": "stac_sum_shtrumpet_stac_g3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "G3",
+      "sample": "susvib_sum_shtrumpet_susvib_g3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "G3",
+      "sample": "stac_sum_shtrumpet_stac_g3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_g3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "sus_sum_shtrumpet_sus_g3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "G#3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_gs3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G#3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_gs3_v3_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_as3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A#3",
+      "sample": "stac_sum_shtrumpet_stac_as3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A#3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_as3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A#3",
+      "sample": "sus_sum_shtrumpet_sus_as3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A#3",
+      "sample": "susvib_sum_shtrumpet_susvib_as3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A#3",
+      "sample": "stac_sum_shtrumpet_stac_as3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A#3",
+      "sample": "susvib_sum_shtrumpet_susvib_as3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A#3",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_as3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "stac_sum_shtrumpet_stac_as3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_as3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "sus_sum_shtrumpet_sus_as3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_d4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D4",
+      "sample": "stac_sum_shtrumpet_stac_d4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D4",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_d4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D4",
+      "sample": "sus_sum_shtrumpet_sus_d4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D4",
+      "sample": "susvib_sum_shtrumpet_susvib_d4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D4",
+      "sample": "stac_sum_shtrumpet_stac_d4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D4",
+      "sample": "susvib_sum_shtrumpet_susvib_d4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D4",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_d4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "stac_sum_shtrumpet_stac_d4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_d4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "sus_sum_shtrumpet_sus_d4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F4",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_f4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F4",
+      "sample": "stac_sum_shtrumpet_stac_f4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F4",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_f4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F4",
+      "sample": "sus_sum_shtrumpet_sus_f4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F4",
+      "sample": "susvib_sum_shtrumpet_susvib_f4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F4",
+      "sample": "stac_sum_shtrumpet_stac_f4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F4",
+      "sample": "susvib_sum_shtrumpet_susvib_f4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F4",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_f4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F4",
+      "sample": "stac_sum_shtrumpet_stac_f4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F4",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_f4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F4",
+      "sample": "sus_sum_shtrumpet_sus_f4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A4",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_a4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "stac_sum_shtrumpet_stac_a4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_a4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "sus_sum_shtrumpet_sus_a4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "susvib_sum_shtrumpet_susvib_a4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "stac_sum_shtrumpet_stac_a4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A4",
+      "sample": "susvib_sum_shtrumpet_susvib_a4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A4",
+      "sample": "harmonm_sus_sum_shtrumpet_harmonm_sus_a4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A4",
+      "sample": "stac_sum_shtrumpet_stac_a4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A4",
+      "sample": "straightm_sus_sum_shtrumpet_straightm_sus_a4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A4",
+      "sample": "sus_sum_shtrumpet_sus_a4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "stac_sum_shtrumpet_stac_c5_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C5",
+      "sample": "sus_sum_shtrumpet_sus_c5_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C5",
+      "sample": "susvib_sum_shtrumpet_susvib_c5_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C5",
+      "sample": "stac_sum_shtrumpet_stac_c5_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C5",
+      "sample": "susvib_sum_shtrumpet_susvib_c5_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C5",
+      "sample": "stac_sum_shtrumpet_stac_c5_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "sus_sum_shtrumpet_sus_c5_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    }
+  ]
 }
